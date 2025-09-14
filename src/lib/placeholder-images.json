@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar for the dashboard header",
+      "imageUrl": "https://picsum.photos/seed/user-avatar/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "map-background",
+      "description": "Background image for the map view placeholder",
+      "imageUrl": "https://picsum.photos/seed/map-background/1200/800",
+      "imageHint": "city map"
+    }
+  ]
+}
